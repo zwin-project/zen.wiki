@@ -1,3 +1,0 @@
-## Merge Policy
-
-## Release Guide
